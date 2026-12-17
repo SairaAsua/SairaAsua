@@ -24,7 +24,7 @@
 
 ## Lo que hago
 
-Estrategia y comunicación · marca e identidad · investigación · producto digital · dirección de equipos de IA · tecnología comunitaria con [AlterMundi](https://altermundi.net/).
+Facilitación con técnicas psicodramáticas · estrategia y comunicación · marca e identidad · investigación · producto digital · dirección de equipos de IA · tecnología comunitaria con [AlterMundi](https://altermundi.net/).
 
 ## En qué puse las manos
 
@@ -39,6 +39,17 @@ Estrategia y comunicación · marca e identidad · investigación · producto di
       <a href="https://sairaasua.github.io/web-hi.altermundi.net/"><img src="assets/portfolio/hit.webp" alt="Caso público sobre la construcción del sitio HIT desde la terminal" width="100%" /></a>
       <h3>🌀 HIT · Teoría de la Información Armónica</h3>
       <p>Investigación de <a href="https://github.com/SairaAsua/movimiento-armonico-investigacion">movimiento armónico</a> (Laban, rope flow, medición y sonificación) y el sitio de HIT, construido desde la terminal con un equipo de agentes.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://psicopompo.harmonicbeacon.com/"><img src="assets/portfolio/psicopompo.webp" alt="Portada nocturna del sitio Psicopompo" width="100%" /></a>
+      <h3>🦋 Psicopompo</h3>
+      <p>Facilitadora de integración con técnicas psicodramáticas, parte del desarrollo y de la investigación del proyecto, y autora de su identidad visual y sitio bilingüe.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 Modo Creativo · escuela de daimons</h3>
+      <p>Una escuela donde chicas y chicos descubren sus superpoderes construyendo su propio daimon, su web y sus creaciones. Diseñamos el programa (un juego de la oca de 24 casillas, nueve rutas y catorce entregables) y facilitamos el plan educativo de cada daimon.</p>
     </td>
   </tr>
   <tr>
@@ -67,7 +78,7 @@ Estrategia y comunicación · marca e identidad · investigación · producto di
   </tr>
 </table>
 
-**También:** [Psicopompo](https://psicopompo.harmonicbeacon.com/) (identidad visual y sitio bilingüe), [DaemonCraft](https://daemoncraft.altermundi.net/) (compañeros de IA en Minecraft), [Phideus](https://phideus.net/) (patrones armónicos entre señales).
+**También:** [DaemonCraft](https://daemoncraft.altermundi.net/) (compañeros de IA en Minecraft), [Phideus](https://phideus.net/) (patrones armónicos entre señales).
 
 ## Lo último en el taller
 
